@@ -77,14 +77,6 @@
 
 ---
 
-### 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bharatmarwah&theme=tokyo-night&hide_border=true" />
-</div>
-
----
-
 ### 📬 Let's Connect
 
 Open to discussions on backend architecture, distributed systems, AI integrations, and scalable platform design.
