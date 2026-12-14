@@ -1,21 +1,16 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Bharat!;Software+Engineer+%7C+Backend+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=00FF9D&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices+%7C+LangChain4j;Building+RAG+and+AI-powered+backends" alt="Typing SVG" />
 </div>
-
-<br />
 
 <h2 align="center">Bharat Marwah</h2>
 
 <p align="center">
-  <strong>Software Engineer | Backend Engineer</strong>
+  <strong>Java Backend Developer | Software Engineer | AI / GenAI Developer</strong><br/>
+  Delhi, India
 </p>
 
 <p align="center">
-  Backend engineer specializing in the design and development of scalable distributed systems and AI-integrated architectures.
-</p>
-
-<p align="center">
-  Experienced in building production-grade backend platforms with LLM integration, retrieval-augmented generation (RAG), and agent-driven workflows, delivering reliable and high-performance systems at scale.
+  Building Spring Boot microservices, JWT and OAuth2 security, and RAG-based AI applications with LangChain4j.
 </p>
 
 <div align="center">
@@ -28,7 +23,6 @@
   <a href="https://bharatmarwah.is-a.dev">
     <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-  
 </div>
 
 <br />
@@ -38,53 +32,73 @@
 ### 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java_21-007396?style=for-the-badge&logo=java&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <br/><br/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <br/><br/>
+  <img src="https://img.shields.io/badge/LangChain4j-1C3C3C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents-4CAF50?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM_Integration-9C27B0?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Pinecone-00A3E0?style=for-the-badge" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Microservices-FF4081?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <br/><br/>
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <br></br>
-  <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </div>
 
 ---
 
-### 🚀 Engineering Focus
+#### 🚀 Featured Projects
 
-- Scalable and resilient API & microservice design  
-- Distributed systems and event-driven architectures  
-- AI-augmented backend systems (RAG, agent workflows, LLM orchestration)  
-- Reactive and asynchronous programming  
-- Secure authentication, authorization, and data protection  
-- Production hardening: observability, monitoring, CI/CD  
+<div align="center">
+
+[![KitFlik 2.0](https://img.shields.io/badge/KitFlik_2.0-Movie_Booking-E50914?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharatmarwah/KitFlik-Distributed-System-v2)
+[![JobLelo AI Agent](https://img.shields.io/badge/JobLelo-AI_Job_Agent-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharatmarwah/JobLeLo-Ai)
+[![Scholarship Sarthi](https://img.shields.io/badge/Scholarship_Sarthi-RAG_Assistant-2E7D32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharatmarwah/Scholarship-saathi)
+
+</div>
+
+### 💼 Experience
+
+**Machine Learning Intern**, Cyberyaan · June 2024 – August 2024
+- Built a CNN-based age prediction system with 93% model accuracy, covering preprocessing, image augmentation, and feature extraction
+- Implemented end-to-end ML pipelines for data preprocessing, model training, and evaluation
+
+---
+
+### 🎓 Education & Certifications
+
+**BCA (Data Science)**, Guru Gobind Singh Indraprastha University · 2022 – 2025 · CGPA 7.9
+
+- Java Spring Framework, Spring Boot & Spring AI (Gen AI), Udemy / Telusko
+- AI Agent, IBM SkillsBuild
+- Software Engineering Job Simulation, Forage (Wells Fargo)
+
+---
+
+### 🧭 Engineering Focus
+
+- Scalable API and microservice design with Spring Boot and Spring Cloud
+- Secure authentication and authorization with JWT (RS256) and OAuth2
+- AI-integrated backends: RAG pipelines, LLM orchestration, and provider fallback
+- Relational and vector data modeling with Hibernate, JPA, and pgvector
 
 ---
 
 ### 📬 Let's Connect
 
-Open to discussions on backend architecture, distributed systems, AI integrations, and scalable platform design.
+Open to Java Backend Developer, Software Engineer, and AI / GenAI Developer roles, and paid internships in Delhi NCR.
 
-- **Portfolio** → https://bharatmarwah.is-a.dev  
-- **LinkedIn** → https://www.linkedin.com/in/bharat-marwah-323056319/  
-- **Email** → bharatmarwah4@gmail.com  
-
-<div align="center">
-  <sub>•2026</sub>
-</div>
+- **Portfolio** → https://bharatmarwah.is-a.dev
+- **LinkedIn** → https://www.linkedin.com/in/bharat-marwah-323056319/
+- **Email** → bharatmarwah4@gmail.com
+- **Phone** → +91 8447655575
