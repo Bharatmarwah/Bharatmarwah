@@ -29,7 +29,6 @@
 - 🔗 **LLM frameworks:** LangChain, LangChain4j, and Spring AI
 - ☕ **Backend:** Spring Boot microservices, Spring Cloud Gateway, Eureka, REST APIs
 - 🔐 **Security:** JWT (RS256) at the gateway, OAuth2 login, refresh-token rotation
-- 🎓 **Education:** BCA (Data Science), GGSIPU · CGPA 7.9
 
 <br/>
 
